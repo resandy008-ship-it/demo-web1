@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bimbel Contoh Cerdas (DEMO) - Rivenhold</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="demo-banner">DEMO - DATA DAN NOMOR DI HALAMAN INI CONTOH, BUKAN BISNIS ASLI</div>
+
+<header class="topbar">
+  <div class="brand">Bimbel Contoh Cerdas</div>
+  <div class="sub">(DEMO) Les privat &amp; kelompok untuk siswa SD-SMA</div>
+</header>
+
+<section class="hero">
+  <h1>Les Makin Gampang, Daftar Tinggal Isi Formulir</h1>
+  <p>Pilih program, lihat jadwal dan biaya, lalu kirim pendaftaran langsung ke WhatsApp admin kami.</p>
+  <a href="#form" class="btn">Daftar / Pesan Sekarang</a>
+</section>
+
+<section id="program-section">
+  <h2>Program &amp; Jadwal</h2>
+  <p class="lead">Contoh program untuk ilustrasi demo.</p>
+  <div class="program-grid">
+    <div class="card">
+      <h3>SD Kelas 1-6</h3>
+      <div class="jadwal">Senin &amp; Rabu, <strong>16.00 - 17.30</strong></div>
+    </div>
+    <div class="card">
+      <h3>SMP Kelas 7-9</h3>
+      <div class="jadwal">Selasa &amp; Kamis, <strong>16.30 - 18.00</strong></div>
+    </div>
+    <div class="card">
+      <h3>SMA Kelas 10-12 (Persiapan Ujian)</h3>
+      <div class="jadwal">Jumat &amp; Sabtu, <strong>13.00 - 15.00</strong></div>
+    </div>
+    <div class="card">
+      <h3>Privat 1-on-1 (Semua Jenjang)</h3>
+      <div class="jadwal">Jadwal fleksibel, <strong>sesuai kesepakatan</strong></div>
+    </div>
+  </div>
+</section>
+
+<section id="biaya">
+  <h2>Biaya (Contoh)</h2>
+  <p class="lead">Angka di bawah hanya ilustrasi untuk demo, bukan harga final.</p>
+  <div class="biaya-grid">
+    <div class="biaya-card">
+      <div>
+        <div class="name">Kelompok SD</div>
+        <div class="desc">8x pertemuan / bulan</div>
+      </div>
+      <div class="price">Rp250.000</div>
+    </div>
+    <div class="biaya-card">
+      <div>
+        <div class="name">Kelompok SMP</div>
+        <div class="desc">8x pertemuan / bulan</div>
+      </div>
+      <div class="price">Rp300.000</div>
+    </div>
+    <div class="biaya-card">
+      <div>
+        <div class="name">Kelompok SMA</div>
+        <div class="desc">8x pertemuan / bulan</div>
+      </div>
+      <div class="price">Rp350.000</div>
+    </div>
+    <div class="biaya-card">
+      <div>
+        <div class="name">Privat 1-on-1</div>
+        <div class="desc">per pertemuan, 90 menit</div>
+      </div>
+      <div class="price">Rp120.000</div>
+    </div>
+  </div>
+  <p class="biaya-note">Biaya belum termasuk modul cetak. Harga contoh, isi sendiri sesuai bisnis Anda.</p>
+</section>
+
+<section id="lokasi">
+  <h2>Lokasi</h2>
+  <div class="lokasi-card">
+    <span class="label">Alamat (contoh)</span>
+    Jl. Mawar Raya No. 12, Kelurahan Contoh, Kecamatan Contoh, Kota Contoh
+    <br><br>
+    <span class="label">Jam Operasional (contoh)</span>
+    Senin - Sabtu, 13.00 - 19.00 WIB
+  </div>
+</section>
+
+<section class="form-section" id="form">
+  <h2>Formulir Pendaftaran / Pemesanan</h2>
+  <p class="lead">Isi data di bawah, lalu tombol kirim akan membuka WhatsApp dengan data ini sudah terisi otomatis.</p>
+  <form id="daftarForm" novalidate>
+    <div class="field" data-field="nama">
+      <label for="nama">Nama Siswa</label>
+      <input type="text" id="nama" name="nama" placeholder="Nama lengkap siswa">
+      <div class="field-error">Nama wajib diisi.</div>
+    </div>
+    <div class="field" data-field="orangtua">
+      <label for="orangtua">Nama Orang Tua / Wali</label>
+      <input type="text" id="orangtua" name="orangtua" placeholder="Nama orang tua / wali">
+      <div class="field-error">Nama orang tua wajib diisi.</div>
+    </div>
+    <div class="field" data-field="hp">
+      <label for="hp">No. WhatsApp Aktif</label>
+      <input type="tel" id="hp" name="hp" placeholder="08xxxxxxxxxx">
+      <div class="field-error">Isi nomor WhatsApp yang benar (10-15 digit).</div>
+    </div>
+    <div class="field" data-field="program">
+      <label for="program">Pilih Program</label>
+      <select id="program" name="program">
+        <option value="">-- Pilih program --</option>
+        <option value="SD Kelas 1-6">SD Kelas 1-6</option>
+        <option value="SMP Kelas 7-9">SMP Kelas 7-9</option>
+        <option value="SMA Kelas 10-12 (Persiapan Ujian)">SMA Kelas 10-12 (Persiapan Ujian)</option>
+        <option value="Privat 1-on-1">Privat 1-on-1 (Semua Jenjang)</option>
+      </select>
+      <div class="field-error">Pilih salah satu program.</div>
+    </div>
+    <div class="field" data-field="catatan">
+      <label for="catatan">Catatan (opsional)</label>
+      <textarea id="catatan" name="catatan" placeholder="Contoh: mau jadwal sore, atau pertanyaan lain"></textarea>
+    </div>
+    <button type="submit" class="btn">Kirim ke WhatsApp</button>
+  </form>
+</section>
+
+<footer>
+  Demo dibuat oleh Rivenhold &middot; <a href="https://wa.me/6289678575754" target="_blank" rel="noopener">Hubungi via WhatsApp</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
